@@ -1,0 +1,957 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Dedicated Investment Advisor | Motilal Oswal — Wealth Management</title>
+  <meta name="description" content="A dedicated Motilal Oswal investment advisor in Faridabad — research-backed ideas, right-entry timing, daily 9:00 AM – 12:00 PM tracking, hedging, and approval-first support across Equity, Commodities, PMS, and more." />
+  <link rel="icon" type="image/png" href="assets/mo-icon.png" />
+  <link rel="apple-touch-icon" href="assets/mo-icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Motilal Oswal Wealth Management — Home">
+        <span class="brand-logo-wrap">
+          <img src="assets/mo-wealth-logo.png" alt="Motilal Oswal Wealth Management" class="brand-logo" />
+        </span>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-meta">
+          <strong>Investment Advisor</strong>
+          <small>Dedicated Client Desk</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#why-mo" class="nav-link">Why Us</a>
+        <a href="#journey" class="nav-link">Process</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#calculator" class="nav-link">Tools</a>
+        <a href="#faq" class="nav-link">FAQs</a>
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta">Book a Call</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ==================== HERO (BENEFIT-FIRST) ==================== -->
+    <section class="hero">
+      <div class="hero-ambient" aria-hidden="true">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy reveal reveal-up">
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            Motilal Oswal &bull; Wealth Management &bull; 8 Years Experience
+          </div>
+
+          <h1 class="hero-title">
+            Your Money. Your Control.<br>
+            <span class="highlight-band">Your Dedicated Advisor.</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Apps give you a screen — we give you a <strong>real partner</strong>. Get research-backed opportunities, right-entry timing, daily <strong>9:00 AM – 12:00 PM</strong> active tracking, and approval-first execution across <strong>Equity, Commodities, PMS</strong>, and more.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">Schedule a Free Consultation</a>
+            <a href="#calculator" class="btn btn-outline">Try Growth Calculator</a>
+          </div>
+
+          <div class="hero-trust-row">
+            <div class="trust-chip">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+              Zero Unapproved Trades
+            </div>
+            <div class="trust-chip">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg>
+              Daily Active Desk: 9 AM – 12 PM
+            </div>
+            <div class="trust-chip">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              Your Own Demat Custody
+            </div>
+          </div>
+        </div>
+
+        <!-- Clean Animated Advisor Desk Card -->
+        <div class="hero-visual parallax-el" data-speed="-0.06">
+          <div class="desk-card reveal reveal-left">
+            <div class="desk-card-top">
+              <div class="desk-brand-head">
+                <img src="assets/mo-icon.png" alt="Motilal Oswal" class="desk-monogram" />
+                <div>
+                  <span class="desk-kicker">Dedicated Relationship Desk</span>
+                  <h2 class="desk-name">Your Advisor</h2>
+                  <p class="desk-role">Motilal Oswal &bull; <span>Faridabad Desk</span></p>
+                </div>
+              </div>
+              <div class="desk-status" id="deskLiveBadge" aria-live="polite">
+                <span class="status-dot"></span>
+                <span id="deskLiveText">Checking IST...</span>
+              </div>
+            </div>
+
+            <div class="desk-highlights">
+              <div class="desk-hl-item">
+                <span class="desk-hl-num">01</span>
+                <div>
+                  <strong>Understand &amp; Personalize</strong>
+                  <p>Goals, horizon, risk profile &amp; amount</p>
+                </div>
+              </div>
+              <div class="desk-hl-item">
+                <span class="desk-hl-num">02</span>
+                <div>
+                  <strong>Right-Time Entry Watch</strong>
+                  <p>Monitors markets &amp; alerts when ready</p>
+                </div>
+              </div>
+              <div class="desk-hl-item">
+                <span class="desk-hl-num">03</span>
+                <div>
+                  <strong>Protect Through Hedging</strong>
+                  <p>Diversified multi-product long-term focus</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Decorative animated trend SVG (purely illustrative) -->
+            <div class="desk-chart" aria-hidden="true">
+              <div class="desk-chart-label">
+                <span>Disciplined Long-Term Approach</span>
+                <span>Illustrative</span>
+              </div>
+              <svg viewBox="0 0 360 72" fill="none" class="trend-svg">
+                <line x1="0" y1="18" x2="360" y2="18" stroke="rgba(255,255,255,0.1)" stroke-dasharray="4 5" />
+                <line x1="0" y1="42" x2="360" y2="42" stroke="rgba(255,255,255,0.1)" stroke-dasharray="4 5" />
+                <path class="trend-area" d="M8 62 L62 49 L115 53 L172 34 L228 38 L290 21 L352 10 L352 70 L8 70 Z" fill="url(#goldFade)" />
+                <path class="trend-line" d="M8 62 L62 49 L115 53 L172 34 L228 38 L290 21 L352 10" stroke="#FBB30B" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+                <circle cx="172" cy="34" r="4" fill="#FBB30B" />
+                <circle cx="290" cy="21" r="4" fill="#FBB30B" />
+                <circle cx="352" cy="10" r="5" fill="#FFFFFF" stroke="#FBB30B" stroke-width="2.5" />
+                <defs>
+                  <linearGradient id="goldFade" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#FBB30B" stop-opacity="0.34" />
+                    <stop offset="100%" stop-color="#FBB30B" stop-opacity="0.0" />
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+
+            <div class="desk-contact-mini">
+              <span><strong>Desk:</strong> 92665 67970</span>
+              <span><strong>Office:</strong> Sector 27C, Faridabad</span>
+            </div>
+          </div>
+
+          <div class="floating-badges-row">
+            <div class="floating-badge">
+              <span class="fb-icon">9–12</span>
+              <span>Daily Market Routine (AM IST)</span>
+            </div>
+            <div class="floating-badge">
+              <span class="fb-icon">7</span>
+              <span>Multi-Product Investment Services</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- KPI Counter Strip -->
+      <div class="container">
+        <div class="stats-strip reveal reveal-up">
+          <div class="stat-card">
+            <div class="stat-value"><span class="counter" data-target="38">38</span>+</div>
+            <div class="stat-label">Years Legacy</div>
+            <div class="stat-sub">Motilal Oswal (Since 1987)</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value"><span class="counter" data-target="8">8</span> Years</div>
+            <div class="stat-label">Advisor Experience</div>
+            <div class="stat-sub">Dedicated client relationship</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value"><span class="counter" data-target="2500">2,500</span>+</div>
+            <div class="stat-label">Business Locations</div>
+            <div class="stat-sub">Across India</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value"><span class="counter" data-target="7">7</span></div>
+            <div class="stat-label">Investment Services</div>
+            <div class="stat-sub">One relationship desk</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 1. WHY MOTILAL OSWAL & TRUST FIRST ==================== -->
+    <section class="section section-light" id="why-mo">
+      <div class="container">
+        <div class="section-header reveal reveal-up">
+          <span class="section-tag">Why Clients Stay With Us</span>
+          <h2 class="section-title">Smarter Than a Broker.<br><span class="title-gold-accent">A Partner for Life.</span></h2>
+          <p class="section-lead">Trusted for <strong>38+ years</strong>. See the real difference between investing alone on an app and having a dedicated Motilal Oswal advisor by your side.</p>
+        </div>
+
+        <div class="compare-card reveal reveal-up">
+          <div class="compare-head">
+            <div class="ch-mo">
+              <span>Why Choose Motilal Oswal?</span>
+            </div>
+            <div class="vs-badge" aria-hidden="true">VS</div>
+            <div class="ch-other">
+              <span>Other Discount Brokers</span>
+            </div>
+          </div>
+
+          <div class="compare-rows">
+            <div class="c-row">
+              <div class="c-cell c-mo">
+                <div class="c-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polygon points="12 8 13.1 10.3 15.6 10.6 13.8 12.3 14.2 14.8 12 13.6 9.8 14.8 10.2 12.3 8.4 10.6 10.9 10.3 12 8" fill="currentColor" stroke="none"/></svg>
+                </div>
+                <div>
+                  <strong>38+ Years of Trust &amp; Legacy</strong>
+                  <p>Built on values and backed by millions of investors across India.</p>
+                </div>
+                <span class="mark-yes" aria-label="Included">&#10003;</span>
+              </div>
+              <div class="c-cell c-other">
+                <span class="mark-no" aria-label="Limited">&#10005;</span>
+                <p>Newer players with a shorter market track record.</p>
+              </div>
+            </div>
+
+            <div class="c-row">
+              <div class="c-cell c-mo">
+                <div class="c-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/><path d="M8 12l2-2 2 2 3-3"/></svg>
+                </div>
+                <div>
+                  <strong>Award-Winning Research &amp; Insights</strong>
+                  <p>Actionable institutional research so you decide with clarity, not guesswork.</p>
+                </div>
+                <span class="mark-yes" aria-label="Included">&#10003;</span>
+              </div>
+              <div class="c-cell c-other">
+                <span class="mark-no" aria-label="Limited">&#10005;</span>
+                <p>Limited or no dedicated in-house research team.</p>
+              </div>
+            </div>
+
+            <div class="c-row">
+              <div class="c-cell c-mo">
+                <div class="c-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
+                </div>
+                <div>
+                  <strong>Dedicated Advisor Support</strong>
+                  <p>One accountable partner who knows your goals and tracks daily.</p>
+                </div>
+                <span class="mark-yes" aria-label="Included">&#10003;</span>
+              </div>
+              <div class="c-cell c-other">
+                <span class="mark-no" aria-label="Limited">&#10005;</span>
+                <p>Mostly self-service chat/tickets without a dedicated contact.</p>
+              </div>
+            </div>
+
+            <div class="c-row">
+              <div class="c-cell c-mo">
+                <div class="c-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"/><path d="M22 12A10 10 0 0 0 12 2v10z"/></svg>
+                </div>
+                <div>
+                  <strong>Wide Range of Investment Options</strong>
+                  <p>Equity, F&amp;O, Commodities, PMS, Mutual Funds, IPOs, Bonds &amp; more.</p>
+                </div>
+                <span class="mark-yes" aria-label="Included">&#10003;</span>
+              </div>
+              <div class="c-cell c-other">
+                <span class="mark-no" aria-label="Limited">&#10005;</span>
+                <p>Narrower product shelf, focused mainly on execution-only trading.</p>
+              </div>
+            </div>
+
+            <div class="c-row">
+              <div class="c-cell c-mo">
+                <div class="c-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                </div>
+                <div>
+                  <strong>Transparent &amp; Strong Security</strong>
+                  <p>Clear processes, secure platforms, and verified order consent.</p>
+                </div>
+                <span class="mark-yes" aria-label="Included">&#10003;</span>
+              </div>
+              <div class="c-cell c-other">
+                <span class="mark-no" aria-label="Limited">&#10005;</span>
+                <p>Fee structures, support, and service standards may vary.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4-Step Execution & Control Flow -->
+        <div class="control-block reveal reveal-up">
+          <div class="control-head">
+            <span class="control-pill">Your Advisor. Your Account. Your Control.</span>
+            <p>Orders are placed on your behalf securely &amp; seamlessly — strictly after your confirmation.</p>
+          </div>
+
+          <div class="cf-grid">
+            <div class="cf-card">
+              <span class="cf-num">1</span>
+              <div class="cf-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              </div>
+              <h3>Share Instruction</h3>
+              <p>You discuss and share your trading or investment instruction with your advisor.</p>
+            </div>
+
+            <div class="cf-arrow" aria-hidden="true">&rarr;</div>
+
+            <div class="cf-card">
+              <span class="cf-num">2</span>
+              <div class="cf-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><rect x="9" y="11" width="6" height="5" rx="1"/><path d="M10.5 11V9.5a1.5 1.5 0 0 1 3 0V11"/></svg>
+              </div>
+              <h3>Secure Verification</h3>
+              <p>Your identity and order consent are confirmed through secure authentication.</p>
+            </div>
+
+            <div class="cf-arrow" aria-hidden="true">&rarr;</div>
+
+            <div class="cf-card">
+              <span class="cf-num">3</span>
+              <div class="cf-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/><path d="M8 10h8M12 7v6"/></svg>
+              </div>
+              <h3>Placed in Your Account</h3>
+              <p>The order is placed directly inside your own trading &amp; Demat account.</p>
+            </div>
+
+            <div class="cf-arrow" aria-hidden="true">&rarr;</div>
+
+            <div class="cf-card">
+              <span class="cf-num">4</span>
+              <div class="cf-icon cf-icon-gold">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              </div>
+              <h3>Instant Confirmation</h3>
+              <p>You receive immediate confirmation directly on your phone and email.</p>
+            </div>
+          </div>
+
+          <div class="cf-trust-row">
+            <div class="cf-trust-item">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              <span>Secure &amp; Compliant</span>
+            </div>
+            <div class="cf-trust-item">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+              <span>Your Account, Your Trades</span>
+            </div>
+            <div class="cf-trust-item">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+              <span>Your Control Always</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. 6-STEP SCROLL-ANIMATED JOURNEY ==================== -->
+    <section class="section" id="journey">
+      <div class="container">
+        <div class="section-header reveal reveal-up">
+          <span class="section-tag">Advisor Roadmap</span>
+          <h2 class="section-title">How Your Advisor Works With You</h2>
+          <p class="section-lead">Scroll through the 6-step process — from understanding your goals to timing entries, monitoring daily, and protecting your wealth over the long term.</p>
+        </div>
+
+        <div class="timeline-shell" id="timelineShell">
+          <svg class="timeline-curve-svg" viewBox="0 0 120 960" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M 60 30 C 102 120, 18 220, 60 320 C 102 420, 18 520, 60 620 C 102 720, 18 820, 60 930"
+                  fill="none" stroke="#DDE1F0" stroke-width="5" stroke-linecap="round" />
+            <path id="curveProgressPath"
+                  d="M 60 30 C 102 120, 18 220, 60 320 C 102 420, 18 520, 60 620 C 102 720, 18 820, 60 930"
+                  fill="none" stroke="#FBB30B" stroke-width="5.5" stroke-linecap="round" />
+          </svg>
+
+          <div class="timeline-steps">
+            <article class="t-step reveal reveal-right" data-step="1">
+              <div class="t-marker">
+                <div class="t-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg></div>
+                <span class="t-num">1</span>
+              </div>
+              <div class="t-card">
+                <span class="t-chip">Discovery First</span>
+                <h3>Understand Your Goals</h3>
+                <p>Before discussing any product, your advisor listens to your financial aspirations — <strong>wealth goals, regular income, capital protection</strong>, or important <strong>future plans</strong>.</p>
+                <ul class="t-tags"><li>Wealth Goals</li><li>Regular Income</li><li>Capital Protection</li><li>Future Plans</li></ul>
+              </div>
+            </article>
+
+            <article class="t-step reveal reveal-left" data-step="2">
+              <div class="t-marker">
+                <div class="t-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg></div>
+                <span class="t-num">2</span>
+              </div>
+              <div class="t-card">
+                <span class="t-chip">Tailored Blueprint</span>
+                <h3>Build a Personalized Plan</h3>
+                <p>Creates a simple, personalized investment roadmap built around your <strong>time horizon</strong>, your <strong>risk profile</strong>, and your <strong>investment amount</strong>.</p>
+                <ul class="t-tags"><li>Time Horizon</li><li>Risk Profile</li><li>Investment Amount</li></ul>
+              </div>
+            </article>
+
+            <article class="t-step reveal reveal-right" data-step="3">
+              <div class="t-marker">
+                <div class="t-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></div>
+                <span class="t-num">3</span>
+              </div>
+              <div class="t-card">
+                <span class="t-chip gold">Research-Backed + Entry Timing</span>
+                <h3>Recommend the Right Opportunities</h3>
+                <p>Shares stock market research-backed ideas across <strong>Equities, Commodities, PMS</strong>, and other products you are interested in — then monitors for the <strong>right time to invest</strong> and informs you when entry conditions align.</p>
+                <ul class="t-tags"><li>Equities &amp; Commodities</li><li>PMS &amp; Other Products</li><li>Right Entry Timing Alert</li></ul>
+              </div>
+            </article>
+
+            <article class="t-step reveal reveal-left" data-step="4">
+              <div class="t-marker">
+                <div class="t-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/><polyline points="7 12 10 9 13 11 17 7"/></svg></div>
+                <span class="t-num">4</span>
+              </div>
+              <div class="t-card">
+                <span class="t-chip">Ongoing Discipline</span>
+                <h3>Monitor &amp; Review</h3>
+                <p>After you invest, your advisor keeps a <strong>close eye on your entire portfolio</strong> — sharing regular updates and reviewing holdings as markets and your financial goals evolve.</p>
+                <ul class="t-tags"><li>Portfolio Watch</li><li>Regular Updates</li><li>Goal Alignment Check</li></ul>
+              </div>
+            </article>
+
+            <article class="t-step reveal reveal-right" data-step="5">
+              <div class="t-marker">
+                <div class="t-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg></div>
+                <span class="t-num">5</span>
+              </div>
+              <div class="t-card">
+                <span class="t-chip gold">Daily 9:00 AM – 12:00 PM &bull; Approval First</span>
+                <h3>Keep You on Track</h3>
+                <p>Active in the <strong>daily market routine from 9:00 AM to 12:00 PM</strong>, delivering proactive updates, timely insights, and action alerts. <strong>You are informed promptly, and action is taken only after receiving your approval.</strong></p>
+                <ul class="t-tags"><li>9 AM – 12 PM Active Desk</li><li>Proactive Market Insights</li><li>Client-Approved Action</li></ul>
+              </div>
+            </article>
+
+            <article class="t-step reveal reveal-left" data-step="6">
+              <div class="t-marker">
+                <div class="t-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div>
+                <span class="t-num">6</span>
+              </div>
+              <div class="t-card">
+                <span class="t-chip">Long-Term Partnership</span>
+                <h3>Grow &amp; Protect Your Wealth</h3>
+                <p>Focuses on protecting your investments through <strong>hedging and diversification</strong>, while aiming for <strong>long-term relationship goals</strong> with support across multiple suitable products.</p>
+                <ul class="t-tags"><li>Investment Hedging</li><li>Diversification</li><li>Multi-Product Support</li></ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. DAILY MARKET ROUTINE ==================== -->
+    <section class="section section-navy" id="routine">
+      <div class="container">
+        <div class="section-header header-light reveal reveal-up">
+          <span class="section-tag tag-gold">Active Trading Support</span>
+          <h2 class="section-title">Daily Market Routine: 9:00 AM – 12:00 PM</h2>
+          <p class="section-lead">Tap each phase below to see how your advisor keeps you informed every morning — always seeking your approval before taking any action.</p>
+        </div>
+
+        <div class="routine-card reveal reveal-up">
+          <div class="routine-tabs" role="tablist" aria-label="Daily market routine timeline">
+            <button class="r-tab active" type="button" role="tab" aria-selected="true" data-slot="pre">
+              <span class="r-time">09:00 AM</span>
+              <span class="r-name">Market Open Prep</span>
+            </button>
+            <button class="r-tab" type="button" role="tab" aria-selected="false" data-slot="entry">
+              <span class="r-time">09:15 AM</span>
+              <span class="r-name">Entry Timing Watch</span>
+            </button>
+            <button class="r-tab" type="button" role="tab" aria-selected="false" data-slot="insights">
+              <span class="r-time">10:30 AM</span>
+              <span class="r-name">Proactive Updates</span>
+            </button>
+            <button class="r-tab" type="button" role="tab" aria-selected="false" data-slot="approval">
+              <span class="r-time">11:30 AM</span>
+              <span class="r-name">Approval &amp; Action</span>
+            </button>
+            <button class="r-tab" type="button" role="tab" aria-selected="false" data-slot="review">
+              <span class="r-time">12:00 PM+</span>
+              <span class="r-name">Track &amp; Hedge</span>
+            </button>
+          </div>
+
+          <div class="routine-panel" id="routinePanel" role="tabpanel">
+            <div class="rp-time-badge" id="rpTime">09:00 AM IST</div>
+            <h3 id="rpTitle">Pre-Market &amp; Opening Cues</h3>
+            <p id="rpDesc">Reviews overnight global trends, commodity moves, key earnings/news triggers, and your active watchlist so you start the trading day with clear context rather than noise.</p>
+            <div class="rp-points" id="rpPoints">
+              <span>Global &amp; Nifty/Sensex setup</span>
+              <span>Bullion &amp; crude oil cues</span>
+              <span>Holdings alert check</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. ALL 7 INVESTMENT SERVICES (3+4 HIERARCHY) ==================== -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-header reveal reveal-up">
+          <span class="section-tag">Multi-Product Access</span>
+          <h2 class="section-title">Our Investment Services</h2>
+          <p class="section-lead">Our <strong>Core Focus</strong> is Equity, Commodities &amp; PMS — backed by 4 complementary offerings. Click any card to view how your advisor helps.</p>
+        </div>
+
+        <div class="filter-bar reveal reveal-up" role="group" aria-label="Filter investment services">
+          <button class="filter-btn active" type="button" data-filter="all">All Services <span>7</span></button>
+          <button class="filter-btn" type="button" data-filter="core">Core Focus <span>3</span></button>
+          <button class="filter-btn" type="button" data-filter="trading">Trading &amp; Hedging <span>2</span></button>
+          <button class="filter-btn" type="button" data-filter="wealth">Wealth &amp; Income <span>5</span></button>
+        </div>
+
+        <div class="services-container" id="servicesGrid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. INTERACTIVE TOOLS: ESTIMATOR + ROADMAP ==================== -->
+    <section class="section section-light" id="calculator">
+      <div class="container">
+        <div class="section-header reveal reveal-up">
+          <span class="section-tag">Plan With Clarity</span>
+          <h2 class="section-title">Illustrative Growth Estimator</h2>
+          <p class="section-lead">Explore how disciplined investing compounds over time — slide the numbers below to visualize your own horizon. <em>(Purely illustrative; returns are not guaranteed.)</em></p>
+        </div>
+
+        <div class="calc-card reveal reveal-up">
+          <div class="calc-left">
+            <div class="calc-mode-toggle" role="tablist" aria-label="Investment mode">
+              <button type="button" class="mode-btn active" id="modeSip" role="tab" aria-selected="true">Monthly SIP</button>
+              <button type="button" class="mode-btn" id="modeLump" role="tab" aria-selected="false">Lump Sum</button>
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-head">
+                <label for="calcAmount" id="calcAmountLabel">Monthly Investment</label>
+                <strong id="calcAmountVal">₹25,000</strong>
+              </div>
+              <input type="range" id="calcAmount" min="5000" max="500000" step="5000" value="25000" />
+              <div class="slider-bounds"><span id="calcAmtMin">₹5,000</span><span id="calcAmtMax">₹5,00,000</span></div>
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-head">
+                <label for="calcYears">Time Horizon</label>
+                <strong id="calcYearsVal">10 Years</strong>
+              </div>
+              <input type="range" id="calcYears" min="1" max="30" step="1" value="10" />
+              <div class="slider-bounds"><span>1 Year</span><span>30 Years</span></div>
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-head">
+                <label for="calcRate">Illustrative Annual Rate</label>
+                <strong id="calcRateVal">10% p.a.</strong>
+              </div>
+              <input type="range" id="calcRate" min="4" max="15" step="0.5" value="10" />
+              <div class="slider-bounds"><span>4%</span><span>15%</span></div>
+            </div>
+
+            <p class="calc-disclaimer">Note: This calculator shows mathematical compounding at your chosen assumption rate for education only — not an assured, projected, or Motilal Oswal promised return. Securities markets are subject to market risks.</p>
+          </div>
+
+          <div class="calc-right">
+            <div class="donut-wrap">
+              <svg viewBox="0 0 180 180" class="donut-svg" aria-hidden="true">
+                <circle cx="90" cy="90" r="70" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="20"/>
+                <circle cx="90" cy="90" r="70" fill="none" stroke="#FBB30B" stroke-width="20"
+                        id="donutGrowthArc" stroke-linecap="butt"
+                        transform="rotate(-90 90 90)" stroke-dasharray="439.82" stroke-dashoffset="160"/>
+              </svg>
+              <div class="donut-center">
+                <small>Estimated Value</small>
+                <strong id="calcTotal">₹51.2 L</strong>
+              </div>
+            </div>
+
+            <div class="calc-breakdown">
+              <div class="cb-row">
+                <span><i class="dot-invested"></i> Invested Amount</span>
+                <strong id="calcInvested">₹30.0 L</strong>
+              </div>
+              <div class="cb-row">
+                <span><i class="dot-growth"></i> Illustrative Growth</span>
+                <strong id="calcGain">₹21.2 L</strong>
+              </div>
+            </div>
+
+            <a href="#planner" class="btn btn-gold btn-sm calc-cta">Build My Goal Roadmap &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. GOAL ROADMAP PREVIEW ==================== -->
+    <section class="section" id="planner">
+      <div class="container">
+        <div class="section-header reveal reveal-up">
+          <span class="section-tag">Personalized Roadmap</span>
+          <h2 class="section-title">Preview Your Personalized Roadmap</h2>
+          <p class="section-lead">Pick your goal, horizon, risk comfort, and preferred products to preview how your advisor approaches your plan — send it directly via WhatsApp, copy, or download.</p>
+        </div>
+
+        <div class="planner-grid reveal reveal-up">
+          <form class="planner-form" id="plannerForm">
+            <div class="form-group">
+              <label for="goalSelect">1. Primary Financial Goal</label>
+              <select id="goalSelect">
+                <option value="Wealth Growth">Long-Term Wealth Creation</option>
+                <option value="Regular Income">Regular Income</option>
+                <option value="Capital Protection">Capital Protection &amp; Stability</option>
+                <option value="Future Plans">Future Plans / Family Goals</option>
+              </select>
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="horizonSelect">2. Time Horizon</label>
+                <select id="horizonSelect">
+                  <option value="0–2 Years (Short)">Short Term (0–2 Years)</option>
+                  <option value="2–5 Years (Medium)" selected>Medium Term (2–5 Years)</option>
+                  <option value="5+ Years (Long)">Long Term (5+ Years)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="riskSelect">3. Risk Profile</label>
+                <select id="riskSelect">
+                  <option value="Conservative">Conservative</option>
+                  <option value="Balanced" selected>Balanced</option>
+                  <option value="Growth / Active">Growth / Active</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="amountInput">4. Indicative Investment Amount (Optional)</label>
+              <input type="text" id="amountInput" placeholder="e.g., ₹25 Lakh, ₹50 Lakh+" maxlength="40" />
+            </div>
+
+            <div class="form-group">
+              <span class="label-text">5. Products You Are Interested In</span>
+              <div class="check-chips" id="productChecks">
+                <label class="check-chip"><input type="checkbox" value="Equity / Stocks" checked /><span>Equity / Stocks</span></label>
+                <label class="check-chip"><input type="checkbox" value="Commodities" checked /><span>Commodities</span></label>
+                <label class="check-chip"><input type="checkbox" value="PMS" checked /><span>PMS</span></label>
+                <label class="check-chip"><input type="checkbox" value="Futures &amp; Options" /><span>F&amp;O</span></label>
+                <label class="check-chip"><input type="checkbox" value="Mutual Funds" /><span>Mutual Funds</span></label>
+                <label class="check-chip"><input type="checkbox" value="IPOs" /><span>IPOs</span></label>
+                <label class="check-chip"><input type="checkbox" value="Bonds / Fixed Income" /><span>Bonds</span></label>
+              </div>
+            </div>
+
+            <div class="planner-btn-row">
+              <button type="button" class="btn btn-whatsapp btn-sm" id="whatsappPlanBtn">Share on WhatsApp</button>
+              <button type="button" class="btn btn-primary btn-sm" id="copyPlanBtn">Copy Summary</button>
+              <button type="button" class="btn btn-outline btn-sm" id="downloadPlanBtn">Download (.txt)</button>
+              <button type="button" class="btn btn-outline btn-sm" id="resetPlanBtn">Reset</button>
+            </div>
+          </form>
+
+          <div class="planner-preview" id="plannerPreview" aria-live="polite">
+            <div class="pp-head">
+              <span class="pp-kicker">Your Illustrative Approach</span>
+              <span class="pp-badge" id="ppGoalBadge">Wealth Growth</span>
+            </div>
+            <h3 class="pp-title">How Your Advisor Will Support You</h3>
+
+            <div class="pp-meta">
+              <div><small>Horizon</small><strong id="ppHorizon">2–5 Years (Medium)</strong></div>
+              <div><small>Risk Profile</small><strong id="ppRisk">Balanced</strong></div>
+              <div><small>Amount</small><strong id="ppAmount">To be discussed</strong></div>
+            </div>
+
+            <div class="pp-products">
+              <small>Selected Interest Areas</small>
+              <div class="pp-pills" id="ppProducts"></div>
+            </div>
+
+            <ol class="pp-steps" id="ppSteps"></ol>
+
+            <p class="pp-note">Illustrative preview only — not personalized investment advice or a return guarantee. Actual product suitability and eligibility are discussed individually.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. CLIENT FAQs ==================== -->
+    <section class="section section-light" id="faq">
+      <div class="container">
+        <div class="section-header reveal reveal-up">
+          <span class="section-tag">Honest Answers</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-lead">Straightforward answers to the questions thoughtful investors ask before starting.</p>
+        </div>
+
+        <div class="faq-list reveal reveal-up">
+          <details class="faq-item" open>
+            <summary>Can any trade be placed in my account without my permission?</summary>
+            <p>Never. Every order is placed only after discussing with you and receiving your explicit confirmation and secure verification. Your account remains 100% under your control at all times.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Why work with a dedicated advisor instead of a free discount app?</summary>
+            <p>Discount apps provide an execution screen, while we provide Motilal Oswal’s 38+ years of research, right-time entry monitoring, daily 9:00 AM – 12:00 PM tracking, hedging awareness, and one accountable human contact who understands your goals.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Are my shares and funds held safely?</summary>
+            <p>Yes. All shares remain in your own CDSL/NSDL Demat account and funds stay strictly within regulated Motilal Oswal / exchange settlement channels — never in an advisor’s personal account.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Which products do you specialize in?</summary>
+            <p>Our primary focus is <strong>Equity / Stocks</strong>, <strong>Commodities</strong>, and <strong>PMS (Portfolio Management Services)</strong>. We also support Futures &amp; Options (including hedging), Mutual Funds, IPOs, and Bonds / Fixed Income whenever suitable for your goals.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Do you promise or guarantee fixed returns?</summary>
+            <p>No. Securities and commodity markets involve risk, and past performance does not assure future returns. Our focus is on disciplined process, research context, risk management, and honest communication.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How do I get started or review my current portfolio?</summary>
+            <p>Simply use the Callback Request form below, call or WhatsApp <strong>92665 67970</strong>, or visit our Faridabad office (Sector 27C, near Sarai Metro Station). We can start with a no-obligation discussion about your existing goals and holdings.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5-PILLAR BAR ==================== -->
+    <section class="pillars-bar">
+      <div class="container pillars-grid-5 reveal reveal-up">
+        <div class="pillar-item-v">
+          <div class="pillar-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+          <strong>Trusted by Millions of Investors</strong>
+        </div>
+        <div class="pillar-item-v">
+          <div class="pillar-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg></div>
+          <strong>Award-Winning Research &amp; Insights</strong>
+        </div>
+        <div class="pillar-item-v">
+          <div class="pillar-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg></div>
+          <strong>Dedicated Advisor Support</strong>
+        </div>
+        <div class="pillar-item-v">
+          <div class="pillar-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></div>
+          <strong>Powerful Platforms Anytime, Anywhere</strong>
+        </div>
+        <div class="pillar-item-v">
+          <div class="pillar-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg></div>
+          <strong>Transparent, Fair &amp; Client-First</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 8. CONTACT, CALLBACK FORM & DISCLOSURES ==================== -->
+    <section class="section section-light" id="contact">
+      <div class="container">
+        <div class="contact-box reveal reveal-up">
+          <div class="contact-left">
+            <span class="contact-logo-wrap">
+              <img src="assets/mo-wealth-logo.png" alt="Motilal Oswal Wealth Management" class="contact-logo" />
+            </span>
+            <span class="contact-kicker">Dedicated Faridabad Desk</span>
+            <h2>Connect With Your Advisor</h2>
+            <p class="contact-role">Point of Contact: <strong>Aman Kumar</strong> &bull; Authorized Person (8 Years Experience)</p>
+
+            <div class="quick-connect-row">
+              <a href="tel:+919266567970" class="btn btn-primary btn-sm">Call 92665 67970</a>
+              <a href="https://wa.me/919266567970?text=Hello%2C%20I%20would%20like%20to%20schedule%20a%20consultation%20with%20my%20Motilal%20Oswal%20advisor." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm">WhatsApp Desk</a>
+            </div>
+
+            <div class="contact-details-list">
+              <div class="c-detail">
+                <div>
+                  <small>Mobile Number</small>
+                  <strong>92665 67970</strong>
+                </div>
+                <button type="button" class="copy-btn" data-copy="9266567970">Copy</button>
+              </div>
+              <div class="c-detail">
+                <div>
+                  <small>Email Address</small>
+                  <strong>motilalfaridabad@gmail.com</strong>
+                </div>
+                <button type="button" class="copy-btn" data-copy="motilalfaridabad@gmail.com">Copy</button>
+              </div>
+              <div class="c-detail">
+                <div>
+                  <small>Daily Active Desk Window</small>
+                  <strong>9:00 AM – 12:00 PM (Market Days)</strong>
+                </div>
+              </div>
+              <div class="c-detail c-address">
+                <div>
+                  <small>Branch / Office Address</small>
+                  <p>Office No 118, 1st Floor, Tower 5, RPS 12th Avenue, near Sarai Metro Station, Pocket C, Sector 27C, Faridabad, Haryana 121003</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-right">
+            <form class="callback-form" id="callbackForm" novalidate>
+              <h3>Request a Callback</h3>
+              <p class="cb-sub">No obligation, no spam — choose your preferred time and topic for a quick conversation.</p>
+
+              <div class="form-group">
+                <label for="cbName">Your Name *</label>
+                <input type="text" id="cbName" placeholder="Enter your full name" required maxlength="60" />
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="cbPhone">Mobile Number *</label>
+                  <input type="tel" id="cbPhone" placeholder="10-digit number" required maxlength="15" />
+                </div>
+                <div class="form-group">
+                  <label for="cbSlot">Preferred Time</label>
+                  <select id="cbSlot">
+                    <option value="9:00 AM – 12:00 PM (Market Hours)">9:00 AM – 12:00 PM</option>
+                    <option value="12:00 PM – 3:30 PM (Afternoon)">12:00 PM – 3:30 PM</option>
+                    <option value="After 3:30 PM (Evening)">After 3:30 PM</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="cbTopic">Topic of Interest</label>
+                <select id="cbTopic">
+                  <option value="Equity / Stocks">Equity / Stocks</option>
+                  <option value="Commodities">Commodities</option>
+                  <option value="PMS (Portfolio Management)">PMS (Portfolio Management)</option>
+                  <option value="Futures &amp; Options / Hedging">Futures &amp; Options / Hedging</option>
+                  <option value="Mutual Funds / IPOs / Bonds">Mutual Funds / IPOs / Bonds</option>
+                  <option value="Portfolio Review &amp; Goal Plan">Portfolio Review &amp; Goal Plan</option>
+                </select>
+              </div>
+
+              <p class="cb-error" id="cbError" role="alert" hidden></p>
+
+              <button type="submit" class="btn btn-primary cb-submit">Prepare Callback Request</button>
+            </form>
+
+            <div class="cb-success" id="cbSuccess" hidden aria-live="polite">
+              <div class="cb-check">&#10003;</div>
+              <h3>Request Prepared!</h3>
+              <p id="cbSuccessMsg"></p>
+              <div class="cb-success-actions">
+                <button type="button" class="btn btn-whatsapp btn-sm" id="waCbBtn">Send on WhatsApp</button>
+                <button type="button" class="btn btn-primary btn-sm" id="copyCbBtn">Copy Details</button>
+                <button type="button" class="btn btn-outline btn-sm" id="newCbBtn">New Request</button>
+              </div>
+              <small class="cb-note">Note: This static website saves your request locally in your browser (no external server). Tap Send on WhatsApp or copy and reach out on 92665 67970.</small>
+            </div>
+          </div>
+        </div>
+
+        <!-- Clean Collapsible Disclosure -->
+        <details class="disclosure reveal reveal-up">
+          <summary>Important Information &amp; Risk Disclosures (Click to read)</summary>
+          <div class="disclosure-body">
+            <p><strong>General Disclaimer:</strong> Investments in securities and commodity markets are subject to market risks. Read all relevant offer documents and risk disclosure documents carefully before investing. Past performance is not indicative of future returns. This website is for general informational purposes only and must not be construed as a guarantee of returns or personalized investment advice.</p>
+            <p><strong>Role Clarity &amp; MOFSL Registrations:</strong> Aman Kumar is an Authorized Person associated with Motilal Oswal Financial Services Limited (MOFSL). SEBI Regn. No.: INZ000158836 (Broker) &bull; IN-DP-16-2015 (DP) &bull; INH000000412 (Research Analyst) &bull; AMFI Registered Mutual Fund Distributor &bull; ARN - 146822. PMS, Futures &amp; Options, Commodities, and other eligible products are subject to applicable regulations, eligibility criteria, and client suitability. Execution actions are taken with explicit client approval.</p>
+            <p><strong>SEBI Risk Disclosures on Derivatives (Study dated January 25, 2023):</strong> 9 out of 10 individual traders in equity Futures and Options Segment incurred net losses. On an average, loss makers registered net trading loss close to ₹50,000, expended an additional 28% of net trading losses as transaction costs, and those making net trading profits incurred between 15% to 50% of such profits as transaction cost.</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== OFFICIAL THINK EQUITY FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <img src="assets/mo-think-equity.jpg" alt="Think Equity Think Motilal Oswal" class="footer-logo-img" />
+      </div>
+      <div class="footer-meta">
+        <h3>Your Dedicated Investment Advisor</h3>
+        <p>Research-backed guidance, daily 9:00 AM – 12:00 PM tracking, hedging protection, and approval-first execution across multi-asset investment avenues.</p>
+        <div class="footer-nav">
+          <a href="#why-mo">Why Us</a>
+          <a href="#journey">Process</a>
+          <a href="#services">Services</a>
+          <a href="#calculator">Calculator</a>
+          <a href="#planner">Roadmap</a>
+          <a href="#faq">FAQs</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>Motilal Oswal Financial Services Limited &bull; Faridabad Desk (Authorized Person: Aman Kumar)</span>
+      <span>Research &bull; Simplicity &bull; Personal Support</span>
+    </div>
+  </footer>
+
+  <!-- Service Detail Modal -->
+  <div class="modal-backdrop" id="serviceModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close service details">&times;</button>
+      <div class="modal-badge" id="modalBadge">Category</div>
+      <h3 class="modal-title" id="modalTitle">Service Name</h3>
+      <p class="modal-desc" id="modalDesc"></p>
+      <div class="modal-section">
+        <h4>How Your Advisor Helps</h4>
+        <ul id="modalHelp"></ul>
+      </div>
+      <div class="modal-section">
+        <h4>Well Suited For</h4>
+        <p id="modalFit"></p>
+      </div>
+      <div class="modal-risk" id="modalRisk"></div>
+      <div class="modal-actions">
+        <a href="#planner" class="btn btn-primary btn-sm" id="modalPlanLink">Add to Roadmap Preview</a>
+        <button type="button" class="btn btn-outline btn-sm" id="modalDismiss">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Back to Top -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Scroll back to top">&uarr;</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
